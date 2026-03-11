@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>NovaPay Cybersecurity Training Portal</title>
+
+<style>
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+margin:0;
+background:#f2f4f7;
+line-height:1.6;
+}
+
+header{
+background:#111827;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+nav{
+background:#1f2937;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 12px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+section{
+max-width:900px;
+margin:25px auto;
+background:white;
+padding:25px;
+border-radius:6px;
+box-shadow:0 0 6px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#111827;
+}
+
+.warning{
+background:#fee2e2;
+padding:12px;
+border-left:5px solid red;
+margin:15px 0;
+}
+
+.safe{
+background:#e0f2fe;
+padding:12px;
+border-left:5px solid #0284c7;
+margin:15px 0;
+}
+
+.flow{
+border-left:4px solid #2563eb;
+padding-left:12px;
+margin:8px 0;
+}
+
+button{
+padding:8px 15px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:4px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1e40af;
+}
+
+footer{
+background:#111827;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>NovaPay Financial Technologies</h1>
+<p>Cybersecurity Awareness Training Portal</p>
+</header>
+
+
+<nav>
+<a href="#overview">Overview</a>
+<a href="#phishing">Phishing</a>
+<a href="#keylogging">Keylogging</a>
+<a href="#malware">Malware</a>
+<a href="#ransomware">Ransomware</a>
+<a href="#protocol">Security Protocol</a>
+<a href="#incident">Incident Response</a>
+<a href="#sources">Sources</a>
+</nav>
+
+
+<section id="overview">
+
+<h2>Why Cybersecurity Matters</h2>
+
+<p>
+NovaPay Financial Technologies provides digital wallets, online payments, and money transfers.
+The company stores sensitive financial information including passwords, bank account numbers,
+credit card information, and transaction histories.
+</p>
+
+<p>
+Cyberattacks targeting fintech companies can result in financial theft, identity fraud,
+and large-scale data breaches. Employees play a critical role in protecting NovaPay systems
+from cyber threats.
+</p>
+
+</section>
+
+
+
+<section id="phishing">
+
+<h2>Phishing Attacks</h2>
+
+<p>
+Phishing is a form of social engineering where attackers impersonate a trusted organization
+in order to trick users into revealing sensitive information or installing malware. 
+</p>
+
+<div class="warning">
+
+<strong>Example Attack at NovaPay</strong>
+
+<ul>
+<li>Employee receives email claiming to be from NovaPay IT.</li>
+<li>Email states password must be reset immediately.</li>
+<li>Link leads to fake login page.</li>
+<li>Employee enters credentials.</li>
+<li>Attacker gains access to internal systems.</li>
+</ul>
+
+</div>
+
+<h3>How to Identify Phishing</h3>
+
+<ul>
+<li>Suspicious email addresses</li>
+<li>Urgent language such as “act now”</li>
+<li>Unexpected attachments</li>
+<li>Links that redirect to unfamiliar domains</li>
+</ul>
+
+</section>
+
+
+
+<section id="keylogging">
+
+<h2>Keylogging</h2>
+
+<p>
+Keylogging malware secretly records every keystroke typed on a computer.
+Attackers use these logs to steal passwords, financial data, and confidential
+login credentials.
+</p>
+
+<div class="warning">
+
+<strong>Possible NovaPay Scenario</strong>
+
+<ul>
+<li>Employee downloads infected spreadsheet.</li>
+<li>Hidden keylogger installs on system.</li>
+<li>Employee logs into transaction database.</li>
+<li>Attacker captures admin password.</li>
+<li>Fraudulent transfers are approved.</li>
+</ul>
+
+</div>
+
+</section>
+
+
+
+<section id="malware">
+
+<h2>Malware</h2>
+
+<p>
+Malware is malicious software designed to gain unauthorized access,
+steal data, or disrupt computer systems. 
+</p>
+
+<h3>Common Malware Types</h3>
+
+<ul>
+<li><b>Virus</b> - attaches to files and spreads when programs run.</li>
+<li><b>Worm</b> - spreads automatically across networks.</li>
+<li><b>Trojan Horse</b> - disguised as legitimate software.</li>
+</ul>
+
+<div class="warning">
+
+<strong>Example Attack</strong>
+
+<ul>
+<li>Employee installs fake payment software update.</li>
+<li>Trojan malware creates remote access backdoor.</li>
+<li>Attackers access NovaPay servers.</li>
+<li>Customer financial data is stolen.</li>
+</ul>
+
+</div>
+
+</section>
+
+
+
+<section id="ransomware">
+
+<h2>Emerging Threat: Ransomware</h2>
+
+<p>
+Ransomware is malware that encrypts files or systems and demands payment
+in exchange for restoring access. 
+</p>
+
+<div class="warning">
+
+<strong>Example Scenario</strong>
+
+<ul>
+<li>Employee opens malicious invoice attachment.</li>
+<li>Ransomware spreads through company network.</li>
+<li>Payment processing servers become encrypted.</li>
+<li>NovaPay services shut down.</li>
+</ul>
+
+</div>
+
+</section>
+
+
+
+<section id="protocol">
+
+<h2>NovaPay Security Protocol</h2>
+
+<h3>Safe Email and Network Behavior</h3>
+
+<div class="flow">1. Receive an email, link, or file.</div>
+<div class="flow">2. Verify sender identity and domain.</div>
+<div class="flow">3. If suspicious, do not click or download.</div>
+<div class="flow">4. Report message to IT security.</div>
+<div class="flow">5. Disconnect device if infection is suspected.</div>
+
+<h3>Multi-Factor Authentication (MFA)</h3>
+
+<div class="safe">
+
+MFA requires users to provide two or more forms of verification when logging
+into systems. Even if a password is stolen, attackers cannot access the account
+without the additional authentication factor.
+
+</div>
+
+<h3>Encryption</h3>
+
+<div class="safe">
+
+Encryption protects sensitive data by converting it into unreadable code
+that can only be decrypted with the correct key. NovaPay uses encryption
+to protect payment data, transaction records, and customer information.
+
+</div>
+
+</section>
+
+
+
+<section id="incident">
+
+<h2>Security Incident Response Checklist</h2>
+
+<p>If you suspect phishing, malware, or unusual system behavior, follow this checklist immediately.</p>
+
+<ol id="checklist">
+
+<li><input type="checkbox"> Do NOT click links or attachments.</li>
+
+<li><input type="checkbox"> Disconnect your device from the network.</li>
+
+<li><input type="checkbox"> Report the incident to the NovaPay IT Security team.</li>
+
+<li><input type="checkbox"> Forward suspicious email to security@novapay.com.</li>
+
+<li><input type="checkbox"> Change exposed passwords.</li>
+
+<li><input type="checkbox"> Enable Multi-Factor Authentication.</li>
+
+<li><input type="checkbox"> Wait for IT before deleting suspicious messages.</li>
+
+</ol>
+
+<button onclick="completeChecklist()">Confirm Checklist Complete</button>
+
+<p id="status"></p>
+
+</section>
+
+
+
+<section id="sources">
+
+<h2>Sources</h2>
+
+<ul>
+
+<li>CISA - Recognize and Report Phishing  
+https://www.cisa.gov/secure-our-world/recognize-and-report-phishing</li>
+
+<li>CISA - Malware, Phishing, and Ransomware Overview  
+https://www.cisa.gov/topics/cyber-threats-and-advisories/malware-phishing-and-ransomware</li>
+
+<li>CISA - Stop Ransomware Guide  
+https://www.cisa.gov/stopransomware/ransomware-guide</li>
+
+<li>NIST Cybersecurity Guidance  
+https://www.nist.gov</li>
+
+</ul>
+
+</section>
+
+
+
+<footer>
+NovaPay Security Awareness Program
+</footer>
+
+
+
+<script>
+
+function completeChecklist(){
+
+let boxes=document.querySelectorAll("#checklist input");
+let done=true;
+
+boxes.forEach(box=>{
+if(!box.checked){done=false;}
+});
+
+let status=document.getElementById("status");
+
+if(done){
+status.innerText="Checklist complete. Incident reported to IT Security.";
+status.style.color="green";
+}else{
+status.innerText="Please complete all checklist steps before confirming.";
+status.style.color="red";
+}
+
+}
+
+</script>
+
+</body>
+</html>
